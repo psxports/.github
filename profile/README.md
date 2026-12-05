@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-## Playable · 10
+## Playable · 11
 
 <table>
   <tr>
@@ -34,27 +34,27 @@
   </tr>
   <tr>
     <td align="center" valign="middle"><a href="https://psxports.to/L/" title="Legend-xport"><img src="https://raw.githubusercontent.com/psxports/Legend-xport/main/cover.png" alt="Legend-xport" width="160"></a></td>
+    <td align="center" valign="middle"><a href="https://psxports.to/MOH/" title="MedalOfHonor-xport"><img src="https://raw.githubusercontent.com/psxports/MedalOfHonor-xport/main/cover.png" alt="MedalOfHonor-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/OB/" title="OverBlood-xport"><img src="https://raw.githubusercontent.com/psxports/OverBlood-xport/main/cover.png" alt="OverBlood-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/O/" title="Overboard-xport"><img src="https://raw.githubusercontent.com/psxports/Overboard-xport/main/cover.png" alt="Overboard-xport" width="160"></a></td>
-    <td align="center" valign="middle"><a href="https://psxports.to/SF/" title="SyphonFilter-xport"><img src="https://raw.githubusercontent.com/psxports/SyphonFilter-xport/main/cover.png" alt="SyphonFilter-xport" width="160"></a></td>
   </tr>
   <tr>
+    <td align="center" valign="middle"><a href="https://psxports.to/SF/" title="SyphonFilter-xport"><img src="https://raw.githubusercontent.com/psxports/SyphonFilter-xport/main/cover.png" alt="SyphonFilter-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/TM3/" title="TwistedMetal3-xport"><img src="https://raw.githubusercontent.com/psxports/TwistedMetal3-xport/main/cover.png" alt="TwistedMetal3-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/V8/" title="Vigilante8-xport"><img src="https://raw.githubusercontent.com/psxports/Vigilante8-xport/main/cover.png" alt="Vigilante8-xport" width="160"></a></td>
   </tr>
 </table>
 
-## W.I.P. · 6
+## W.I.P. · 5
 
 <table>
   <tr>
     <td align="center" valign="middle"><a href="https://github.com/psxports/GranTurismo-xport" title="GranTurismo-xport"><img src="https://raw.githubusercontent.com/psxports/GranTurismo-xport/main/cover.png" alt="GranTurismo-xport" width="160"></a></td>
-    <td align="center" valign="middle"><a href="https://github.com/psxports/MedalOfHonor-xport" title="MedalOfHonor-xport"><img src="https://raw.githubusercontent.com/psxports/MedalOfHonor-xport/main/cover.png" alt="MedalOfHonor-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://github.com/psxports/MetalGearSolid-xport" title="MetalGearSolid-xport"><img src="https://raw.githubusercontent.com/psxports/MetalGearSolid-xport/main/cover.png" alt="MetalGearSolid-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://github.com/psxports/MortalKombatMythologies-xport" title="MortalKombatMythologies-xport"><img src="https://raw.githubusercontent.com/psxports/MortalKombatMythologies-xport/main/cover.png" alt="MortalKombatMythologies-xport" width="160"></a></td>
+    <td align="center" valign="middle"><a href="https://github.com/psxports/ResidentEvilSurvivor-xport" title="ResidentEvilSurvivor-xport"><img src="https://raw.githubusercontent.com/psxports/ResidentEvilSurvivor-xport/main/cover.png" alt="ResidentEvilSurvivor-xport" width="160"></a></td>
   </tr>
   <tr>
-    <td align="center" valign="middle"><a href="https://github.com/psxports/ResidentEvilSurvivor-xport" title="ResidentEvilSurvivor-xport"><img src="https://raw.githubusercontent.com/psxports/ResidentEvilSurvivor-xport/main/cover.png" alt="ResidentEvilSurvivor-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://github.com/psxports/RoadRashJailbreak-xport" title="RoadRashJailbreak-xport"><img src="https://raw.githubusercontent.com/psxports/RoadRashJailbreak-xport/main/cover.png" alt="RoadRashJailbreak-xport" width="160"></a></td>
   </tr>
 </table>
