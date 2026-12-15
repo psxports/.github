@@ -3,7 +3,7 @@
 
 <!-- A repository with several topics appears once, under enhanced before playable -->
 
-## Enhanced · 9
+## Enhanced · 10
 
 <table>
   <tr>
@@ -20,10 +20,11 @@
   </tr>
   <tr>
     <td align="center" valign="middle"><a href="https://psxports.to/TD5/" title="TestDrive5-xport"><img src="https://raw.githubusercontent.com/psxports/TestDrive5-xport/main/cover.png" alt="TestDrive5-xport" width="160"></a></td>
+    <td align="center" valign="middle"><a href="https://psxports.to/V8/" title="Vigilante8-xport"><img src="https://raw.githubusercontent.com/psxports/Vigilante8-xport/main/cover.png" alt="Vigilante8-xport" width="160"></a></td>
   </tr>
 </table>
 
-## Playable · 11
+## Playable · 10
 
 <table>
   <tr>
@@ -41,7 +42,6 @@
   <tr>
     <td align="center" valign="middle"><a href="https://psxports.to/SF/" title="SyphonFilter-xport"><img src="https://raw.githubusercontent.com/psxports/SyphonFilter-xport/main/cover.png" alt="SyphonFilter-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/TM3/" title="TwistedMetal3-xport"><img src="https://raw.githubusercontent.com/psxports/TwistedMetal3-xport/main/cover.png" alt="TwistedMetal3-xport" width="160"></a></td>
-    <td align="center" valign="middle"><a href="https://psxports.to/V8/" title="Vigilante8-xport"><img src="https://raw.githubusercontent.com/psxports/Vigilante8-xport/main/cover.png" alt="Vigilante8-xport" width="160"></a></td>
   </tr>
 </table>
 
