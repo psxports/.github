@@ -3,7 +3,7 @@
 
 <!-- A repository with several topics appears once, under enhanced before playable -->
 
-## Enhanced · 10
+## Enhanced · 12
 
 <table>
   <tr>
@@ -16,15 +16,17 @@
     <td align="center" valign="middle"><a href="https://psxports.to/NFS4/" title="NFS4-xport"><img src="https://raw.githubusercontent.com/psxports/NFS4-xport/main/cover.png" alt="NFS4-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/P2/" title="Pandemonium2-xport"><img src="https://raw.githubusercontent.com/psxports/Pandemonium2-xport/main/cover.png" alt="Pandemonium2-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="http://psxports.to/RR/" title="RapidRacer-xport"><img src="https://raw.githubusercontent.com/psxports/RapidRacer-xport/main/cover.png" alt="RapidRacer-xport" width="160"></a></td>
-    <td align="center" valign="middle"><a href="https://psxports.to/T3/" title="Tekken3-xport"><img src="https://raw.githubusercontent.com/psxports/Tekken3-xport/main/cover.png" alt="Tekken3-xport" width="160"></a></td>
+    <td align="center" valign="middle"><a href="https://psxports.to/RRJ/" title="RoadRashJailbreak-xport"><img src="https://raw.githubusercontent.com/psxports/RoadRashJailbreak-xport/main/cover.png" alt="RoadRashJailbreak-xport" width="160"></a></td>
   </tr>
   <tr>
+    <td align="center" valign="middle"><a href="https://psxports.to/SF/" title="SyphonFilter-xport"><img src="https://raw.githubusercontent.com/psxports/SyphonFilter-xport/main/cover.png" alt="SyphonFilter-xport" width="160"></a></td>
+    <td align="center" valign="middle"><a href="https://psxports.to/T3/" title="Tekken3-xport"><img src="https://raw.githubusercontent.com/psxports/Tekken3-xport/main/cover.png" alt="Tekken3-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/TD5/" title="TestDrive5-xport"><img src="https://raw.githubusercontent.com/psxports/TestDrive5-xport/main/cover.png" alt="TestDrive5-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/V8/" title="Vigilante8-xport"><img src="https://raw.githubusercontent.com/psxports/Vigilante8-xport/main/cover.png" alt="Vigilante8-xport" width="160"></a></td>
   </tr>
 </table>
 
-## Playable · 11
+## Playable · 9
 
 <table>
   <tr>
@@ -40,8 +42,6 @@
     <td align="center" valign="middle"><a href="https://psxports.to/O/" title="Overboard-xport"><img src="https://raw.githubusercontent.com/psxports/Overboard-xport/main/cover.png" alt="Overboard-xport" width="160"></a></td>
   </tr>
   <tr>
-    <td align="center" valign="middle"><a href="https://psxports.to/RRJ/" title="RoadRashJailbreak-xport"><img src="https://raw.githubusercontent.com/psxports/RoadRashJailbreak-xport/main/cover.png" alt="RoadRashJailbreak-xport" width="160"></a></td>
-    <td align="center" valign="middle"><a href="https://psxports.to/SF/" title="SyphonFilter-xport"><img src="https://raw.githubusercontent.com/psxports/SyphonFilter-xport/main/cover.png" alt="SyphonFilter-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://psxports.to/TM3/" title="TwistedMetal3-xport"><img src="https://raw.githubusercontent.com/psxports/TwistedMetal3-xport/main/cover.png" alt="TwistedMetal3-xport" width="160"></a></td>
   </tr>
 </table>
