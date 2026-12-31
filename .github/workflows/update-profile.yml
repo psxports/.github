@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Generate project catalog
+      - name: Generate Online, Enhanced, Playable and W.I.P. catalog
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/update-profile.py

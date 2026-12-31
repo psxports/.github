@@ -58,12 +58,13 @@ def cover(repo):
 
 
 def render(rows):
-    groups = {"Enhanced": [], "Playable": [], "W.I.P.": []}
+    groups = {"Online": [], "Enhanced": [], "Playable": [], "W.I.P.": []}
     for row in sorted(rows, key=lambda row: row["name"].casefold()):
-        topic = "Enhanced" if "enhanced" in row["topics"] else "Playable" if "playable" in row["topics"] else "W.I.P."
+        topic = next((title for title in ("Online", "Enhanced", "Playable")
+                      if title.lower() in row["topics"]), "W.I.P.")
         groups[topic].append(row)
     lines = ["<!-- projects:start -->", "# Projects", "",
-             "<!-- A repository with several topics appears once, under enhanced before playable -->", ""]
+             "<!-- A repository appears once: online before enhanced before playable -->", ""]
     for title, entries in groups.items():
         lines += [f"## {title} · {len(entries)}", ""]
         if not entries:
