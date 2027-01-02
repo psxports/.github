@@ -46,20 +46,20 @@
   </tr>
 </table>
 
-## Playable · 1
+## Playable · 2
 
 <table>
   <tr>
     <td align="center" valign="middle"><a href="https://psxports.to/GT/" title="GranTurismo-xport"><img src="https://raw.githubusercontent.com/psxports/GranTurismo-xport/main/cover.png" alt="GranTurismo-xport" width="160"></a></td>
+    <td align="center" valign="middle"><a href="https://psxports.to/MKM/" title="MortalKombatMythologies-xport"><img src="https://raw.githubusercontent.com/psxports/MortalKombatMythologies-xport/main/cover.png" alt="MortalKombatMythologies-xport" width="160"></a></td>
   </tr>
 </table>
 
-## W.I.P. · 3
+## W.I.P. · 2
 
 <table>
   <tr>
     <td align="center" valign="middle"><a href="https://github.com/psxports/MetalGearSolid-xport" title="MetalGearSolid-xport"><img src="https://raw.githubusercontent.com/psxports/MetalGearSolid-xport/main/cover.png" alt="MetalGearSolid-xport" width="160"></a></td>
-    <td align="center" valign="middle"><a href="https://github.com/psxports/MortalKombatMythologies-xport" title="MortalKombatMythologies-xport"><img src="https://raw.githubusercontent.com/psxports/MortalKombatMythologies-xport/main/cover.png" alt="MortalKombatMythologies-xport" width="160"></a></td>
     <td align="center" valign="middle"><a href="https://github.com/psxports/ResidentEvilSurvivor-xport" title="ResidentEvilSurvivor-xport"><img src="https://raw.githubusercontent.com/psxports/ResidentEvilSurvivor-xport/main/cover.png" alt="ResidentEvilSurvivor-xport" width="160"></a></td>
   </tr>
 </table>
